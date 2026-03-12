@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="keywords" content="portfolio, Daniela, Danailova">
+        <meta name="author" content="Me">
+        <meta name="description" content="Portfolio">
+        <meta name="refresh" content="10">
+        <meta http-equiv="x-ua-compatible" content="ie=edge"> 
+        <meta name="robots" content="index"> 
+        <title>Portfolio Daniela</title>
+        <link rel="icon" href="/Users/Dani/Documents/uni/уеб-технологии/kursuva-rabota/images/logo.png">
+        <script src="https://kit.fontawesome.com/d7db73c23c.js" crossorigin="anonymous"></script>
+        <link rel="stylesheet" href="/style/style.css">
+                
+    </head>
+    <body>
+        <div id="wrapper">
+            <!--***Navigation***-->
+                <div id="logo"><img src="/images/logo.png" alt="logo.png"></div>
+                    <ul id="list">
+                        <li> <a href="contacts.html"> Contacts</a></li>
+                        <li> <a href="aboutMe.html"> About me</a></li>
+                        <li> <a href="form.html"> Form</a></li>
+                    </ul> 
+                    <div id="clock"></div>
+            <!--***My abilities***-->               
+            <div id="Me">
+                <div id="photo"><img src="images/IMG_7239-removebg-preview.png" alt=""></div>
+                <div id="informationForMe">
+                    <h3>Hello I`m Daniela</h3>
+                    <h1>Visual Designer</h1>
+                    <pre>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Molestiae quo doloribus necessitatibus, 
+                        hic repudiandae asperiores atque amet sapiente quibusdam eos illum nisi recusandae
+                         ea neque nesciunt veniam tempore voluptate dolores.</pre>
+                            <button id="button">About Me</button>
+                </div>
+            </div> 
+            <div id="Projects">
+                <div class="specialities">
+                    <i class="fa-brands fa-html5"></i>
+                    <h2 class="name">HTML</h2>
+                    <p class="content">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos consequuntur 
+                        temporibus laborum, reiciendis, et eum debitis pariatur, 
+                        laudantium totam nostrum perferendis illo velit doloremque 
+                        ipsa esse possimus recusandae aliquam cumque!</p>
+                        <p class="seeMore">Know more</p>
+                </div>
+                <div class="specialities">
+                    <div class="pic"><i class="fa-brands fa-css3-alt"></i></div>
+                    <h2 class="name">CSS</h2>
+                    <p class="content">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos consequuntur 
+                        temporibus laborum, reiciendis, et eum debitis pariatur, 
+                        laudantium totam nostrum perferendis illo velit doloremque 
+                        ipsa esse possimus recusandae aliquam cumque!</p>
+                        <p class="seeMore">Know more</p>
+                </div>
+                <div class="specialities">
+                    <div class="pic"><i class="fa-brands fa-square-js"></i></div>
+                    <h2 class="name">Java Script</h2>
+                    <p class="content">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos consequuntur 
+                        temporibus laborum, reiciendis, et eum debitis pariatur, 
+                        laudantium totam nostrum perferendis illo velit doloremque 
+                        ipsa esse possimus recusandae aliquam cumque!</p>
+                        <p class="seeMore">Know more</p>
+                </div>
+            </div>
+            <!--***Experience***-->
+            <div id="experience">
+                    <table>
+                        <tr>
+                            <td colspan="2" rowspan="2"> <span>6</span> <br> years Experience</td>
+                            <td> <span> 20+</span> <br> Credits</td>
+                            <td> <span>0</span> <br> Years Experience</td>
+                        </tr>
+                        <tr>
+                            <td> <span>5</span> <br> Projects</td>
+                            <td> <span>10</span> <br> Achievments</td>
+                        </tr>
+                    </table>
+                </div>
+            <!--***Projects pics***-->
+            <div id="projects">
+                <div id="text+button">
+                    <h2>Feutured projects</h2>
+                    <p>Learn more about my projects</p>
+                    <button id="view all">View all</button>
+                </div>
+                <div id="table2">
+                    <table>
+                        <tr>
+                            <td><img src="/Users/Dani/Documents/Lightshot/pets-adoption.png" alt="project.png"><h3>Pets Adoption</h3><button>Know more</button></td>
+                            <td><img src="/Users/Dani/Documents/Lightshot/fitness-site.png" alt="project.png"><h3>Fitness site</h3><button>Know more</button></td>
+                        </tr>
+                        <tr>
+                            <td><img src="/Users/Dani/Documents/Lightshot/monkey-love.jpg" alt="project.png"><h3>Monkey love</h3><button>Know more</button></td>
+                            <td><img src="/Users/Dani/Documents/Lightshot/card.png" alt="project.png"><h3>Card</h3><button>Know more</button></td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+            <footer>
+                <div id="logo2"><img src="/images/logo.png" alt=""></div>
+                <div id="socialMedias">
+                   <a href="https://www.instagram.com/d_dimitrova19/"> <i class="fa-brands fa-instagram"></i></a>
+                   <a href="https://www.facebook.com/profile.php?id=100014448346698"><i class="fa-brands fa-facebook"></i></a>
+                   <a href="https://www.linkedin.com/in/daniela-danailova-ab9214224/"> <i class="fa-brands fa-linkedin"></i></a>
+                   <i class="fa-solid fa-phone"></i>
+                </div> 
+            </footer>
+                <script>
+                     function currentTime() {
+  let date = new Date(); 
+  let hh = date.getHours();
+  let mm = date.getMinutes();
+  let ss = date.getSeconds();
+     
+  
+   hh = (hh < 10) ? "0" + hh : hh;
+   mm = (mm < 10) ? "0" + mm : mm;
+   ss = (ss < 10) ? "0" + ss : ss;
+    
+   let time = hh + ":" + mm + ":" + ss;
+
+  document.getElementById("clock").innerText = time; 
+  var t = setTimeout(function(){ currentTime() }, 1000); 
+
+}
+
+currentTime();
+                </script>
+           
+        </div>
+    </body>
+</html>

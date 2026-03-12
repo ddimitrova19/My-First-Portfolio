@@ -1,0 +1,371 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    width: 100%;
+    background-color: black;
+    color: white;
+    letter-spacing: 1px;
+}
+
+#wrapper{
+    width: 100%;
+    height: 100%;
+}
+
+#logo{
+    width: 50px;
+    height: 50px;
+}
+
+#logo>img{
+    width: 50px;
+    height: 50px;
+}
+
+#nav{
+    position: top;
+    width: 50px;
+    height: 50px;
+    display: flex;
+}
+
+#logo{
+    position: left;
+    font-size: 10px;
+}
+
+#list{
+    position: top;
+    list-style-type: none;
+    z-index: 1;
+    display: flex;
+    justify-content: space-around;
+    margin-top: -50px;
+    padding-top: 15px;
+    
+}
+
+a{
+    text-decoration: none;
+}
+
+a:hover{
+    cursor: pointer;
+}
+
+a:visited{
+    color: red;
+}
+
+a:link{
+    color: white;
+}
+
+#Me{
+    padding-top: 50px;
+    display: flex;
+}
+
+#photo>img{
+    width: 300px;
+    height: 400px;
+    margin-left: 50px;
+}
+
+#informationForMe{
+    padding-top: 110px;
+    margin-left: 140px;
+}
+
+#informationForMe>h3{
+    color: red;
+}
+
+#button{
+    padding: 5px 20px;
+    border-radius: 5px;
+    background-image: linear-gradient(to bottom right, black, red);
+    color: white;
+    font-weight: bold;
+    margin-top: 40px;
+}
+
+#Projects{
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+}
+
+.specialities{
+    background-color: #0c0c0c;
+    height: 500px;
+    text-align: center;
+}
+
+#Projects > div:nth-child(2){
+    background-image: linear-gradient(to bottom right, black, red);
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.pic{
+    width: 50px;
+    height: 50px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.pic>i{
+    color: red;
+    font-size: 40pt;
+}
+
+#Projects > div.specialities > i{
+    color: red;
+    font-size: 40pt;
+    margin-bottom: 30px;
+    text-align: left;
+}
+
+#Projects > div:nth-child(3){
+    background-color: #0c0c0c;
+}
+
+#Projects > div.specialities{
+    text-align: left;
+}
+
+#experience{
+    width: 300px;
+    height: 300px;
+}
+
+table, tr, td{
+    /*border: solid 2px red;*/
+    margin-top: 150px;
+}
+
+table{
+    width: 300px;
+    height: 300px;
+    background-color: #0c0c0c;
+}
+
+span{
+    font-size: larger;
+    color: red;
+    font-weight: bold;
+}
+
+#projects{
+    width: 800px;
+    height: 800px;
+}
+
+#text+button{
+    display: flex;
+    justify-content: space-around;
+    width: 100px;
+    height: 100px;
+}
+
+#text+button>h2{
+    font-weight: bold;
+}
+
+td{
+    text-align: center;
+    font-size: 25pt;
+}
+
+#experience{
+    margin-left: 400px;
+    margin-right: 200px;
+}
+
+#experience > table > tbody > tr:nth-child(1) > td:nth-child(1){
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+#experience > table > tbody > tr:nth-child(1) > td:nth-child(2){
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+#experience > table > tbody > tr:nth-child(1) > td:nth-child(3)
+{
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+#experience > table > tbody > tr:nth-child(2) > td:nth-child(2)
+{
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+#experience > table > tbody > tr:nth-child(2) > td:nth-child(3){
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+#projects{
+    /*display: flex;
+    justify-content: center;*/
+    width: 100%;
+    height: 900px;
+    padding-top: 100px;
+}
+
+#text+button{
+    width: 100%;
+    height: 200px;
+    padding-bottom: 50px;
+}
+
+#text+button>h2{
+    font-size: 24pt;
+}
+
+#view\ all{
+   float: right;
+   margin-right: 100px;
+   padding: 5px 20px;
+    border-radius: 5px;
+   background-image: linear-gradient(to bottom right, black, red);
+    color: white;
+    font-weight: bold;
+}
+
+#table2{
+    margin-left: 400px;
+    margin-right: 200px;
+}
+
+/*#table2>table,tr,td{
+    border: solid red 2px;
+}*/
+
+#table2 > table > tbody > tr:nth-child(1) > td:nth-child(1){
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+#table2 > table > tbody > tr:nth-child(1) > td:nth-child(2){
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+#table2 > table > tbody > tr > td > img{
+    width: 300px;
+    height: 200px;
+    padding-top: 10px;
+    opacity: 0.7;
+}
+
+#table2 > table > tbody > tr > td > img:hover{
+    opacity: 1;
+}
+
+#table2 > table > tbody > tr > td > button{
+    padding: 5px 20px;
+     border-radius: 5px;
+    background-image: linear-gradient(to bottom right, black, red);
+     color: white;
+     font-weight: bold;
+     margin-bottom: 20px;
+}
+
+#table2 > table > tbody > tr > td > button:hover{
+    cursor: pointer;
+}
+
+footer{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 100px;
+    width: 100%;
+    height: 100px;
+    background-color: #0c0c0c;
+    box-shadow: 2px 2px 5px red;
+}
+
+#logo2{
+    /*align-items: flex-start;*/
+    width: 25%;
+    height: 100%;
+}
+
+#logo2>img{
+    width: 25%;
+    height: 100%;
+    align-items: center;
+}
+
+#socialMedias{
+    font-size: 20pt;
+    justify-content: space-around;
+    margin-top: 10px;
+}
+
+/*#socialMedias:hover{
+    color: red;
+    cursor: pointer;
+}*/
+
+.fa-instagram{
+    margin-right: 50px;
+    color: white;
+}
+
+.fa-instagram:hover{
+    color: red;
+    cursor: pointer;
+}
+
+
+.fa-facebook{
+    margin-right: 50px;
+    color: red;
+}
+
+.fa-facebook:hover{
+    color: white;
+    cursor: pointer;
+}
+
+.fa-linkedin{
+    margin-right: 50px;
+    color: red;
+}
+
+.fa-linkedin:hover{
+    color: white;
+    cursor: pointer;
+}
+
+.fa-phone:hover{
+    color: red;
+    cursor: pointer;
+}
+
+#clock {
+    height: 100px;
+    width: 100%;
+    color: red;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+  }
